@@ -1,0 +1,49 @@
+name: Java Compile Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compile-java:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Compile every Java file individually
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t java_files < <(find dsa core-cs -type f -name "*.java" | sort)
+
+          if [ ${#java_files[@]} -eq 0 ]; then
+            echo "No .java files found under dsa/ or core-cs/."
+            exit 0
+          fi
+
+          out_dir="$(mktemp -d)"
+          trap 'rm -rf "$out_dir"' EXIT
+
+          failed=0
+          for file in "${java_files[@]}"; do
+            echo "Compiling $file..."
+            rm -rf "$out_dir"/*
+            if ! javac -d "$out_dir" "$file"; then
+              echo "::error file=$file::Failed to compile $file"
+              failed=1
+            fi
+          done
+
+          if [ "$failed" -ne 0 ]; then
+            exit 1
+          fi
+
+          echo "All ${#java_files[@]} Java file(s) compiled successfully."

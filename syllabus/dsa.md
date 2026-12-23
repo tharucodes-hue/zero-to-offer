@@ -24,6 +24,9 @@ Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are 
     * Shadowing
     * Variable length arguments
     * Overloading
+* `[+]` Java Collections Basics (P1 prerequisite, before HashMap-heavy problems)
+    * `List` (`ArrayList`), `Map` (`HashMap`, `LinkedHashMap`, `TreeMap`), `Set` (`HashSet`), `Deque` (`ArrayDeque`), `PriorityQueue`
+    * Idioms: `getOrDefault`, `computeIfAbsent`, custom `Comparator`
 * Arrays (P1) — [dsa/01-arrays-and-hashing](../dsa/01-arrays-and-hashing/) | [dsa/02-two-pointers](../dsa/02-two-pointers/) | [dsa/03-sliding-window-and-prefix-sums](../dsa/03-sliding-window-and-prefix-sums/) | [dsa/04-binary-search](../dsa/04-binary-search/)
     * Introduction, memory management, input and output, `ArrayList` introduction
     * `[+]` 2D arrays and matrix problems
@@ -42,7 +45,7 @@ Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are 
     * Complete bitwise operators, range of numbers, prime numbers, Sieve of Eratosthenes, Newton's square root method, factors, modulo properties, number theory, HCF and LCM, Euclidean algorithm, `BigInteger` and `BigDecimal`
     * `[+]` Fast exponentiation
     * `[+]` Bit tricks: single number, count set bits, power of two, bitmask subsets
-* Recursion (P1) — [dsa/11-recursion-and-backtracking](../dsa/11-recursion-and-backtracking/)
+* Recursion (P1) — [dsa/08-recursion-and-backtracking](../dsa/08-recursion-and-backtracking/)
     * Flow of recursive programs and stacks, tree building of function calls, tail recursion
     * Sorting: merge sort, quick sort
     * Backtracking: N-Queens, N-Knights, Sudoku solver, maze problems, `[+]` permutations, combinations, combination sum, `[+]` word search, generate parentheses, palindrome partitioning
@@ -59,11 +62,11 @@ Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are 
     * `[+]` Monotonic stack (next greater element, daily temperatures, largest rectangle in histogram)
     * `[+]` Monotonic deque (sliding window maximum), Min stack, `ArrayDeque` instead of `Stack`
 * File handling (P3)
-* Trees (P1) — [dsa/08-trees](../dsa/08-trees/)
+* Trees (P1) — [dsa/09-trees](../dsa/09-trees/)
     * Binary trees, binary search trees, DFS, BFS
     * `[+]` Height, diameter, balanced tree, symmetric tree, LCA, path sum, max path sum, level order, zigzag, left/right views, validate BST, kth smallest in BST, construct from traversals, serialize/deserialize
     * AVL trees, Segment tree, Fenwick tree / Binary Indexed Tree
-* Heaps (P1) — [dsa/09-heaps](../dsa/09-heaps/)
+* Heaps (P1) — [dsa/10-heaps](../dsa/10-heaps/)
     * Theory, `PriorityQueue`, heapsort, two heaps method, k-way merge, top k elements, interval problems
     * `[+]` Task scheduler, meeting rooms II, reorganize string
 * HashMap (P1) — [dsa/01-arrays-and-hashing](../dsa/01-arrays-and-hashing/) | [dsa/16-design](../dsa/16-design/)
@@ -74,7 +77,7 @@ Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are 
     * `[+]` Three sum, container with most water, trapping rain water
     * `[+]` Fixed and variable window, minimum window substring, longest repeating character replacement
     * `[+]` Prefix sums, difference arrays, 2D prefix sums
-* Tries (P2) — [dsa/10-tries](../dsa/10-tries/)
+* Tries (P2) — [dsa/11-tries](../dsa/11-tries/)
     * `[+]` Insert, search, prefix search, word search II, autocomplete, longest common prefix
 * Graphs (P1) — [dsa/12-graphs](../dsa/12-graphs/)
     * BFS, DFS, connected components, MST (Kruskal, Prim), Dijkstra, topological sort, Bellman-Ford, A*

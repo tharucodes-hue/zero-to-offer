@@ -2,6 +2,7 @@
  * Title: Contains Duplicate
  * Platform: LeetCode #217
  * Difficulty: Easy
+ * Status: Solved independently
  * Pattern: Arrays and Hashing
  * Approach:
  *   Insert each number into a HashSet as we iterate through the array.

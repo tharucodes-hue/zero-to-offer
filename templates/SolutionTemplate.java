@@ -2,6 +2,8 @@
  * Title: Problem Title
  * Platform: LeetCode #0000
  * Difficulty: Easy
+ * Status: Attempted
+ *   (Valid statuses: Attempted | Solved independently | Re-solved after one week | Interview-ready)
  * Pattern: Pattern Name
  * Approach:
  *   Briefly describe the core idea in 2 to 3 lines.

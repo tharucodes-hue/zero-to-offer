@@ -6,7 +6,7 @@
 ![Language](https://img.shields.io/badge/Language-Java%2017%2B-orange)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-A one-year public learning repository (January 2027 to December 2027) documenting my journey through Data Structures and Algorithms in Java, core Computer Science subjects, open-source contributions (GSoC and MLH), and four quarterly engineering projects. Everything here—notes, patterns, problem checklists, and Java solutions—is written in my own words as I study and share weekly breakdowns on YouTube.
+A one-year public learning repository (January 2027 to December 2027) documenting my journey through Data Structures and Algorithms in Java, core Computer Science subjects, open-source contributions (GSoC and MLH), and four quarterly engineering projects. Everything here—notes, patterns, problem checklists, and Java solutions—is written in my own words as I study and share 3 videos a week (Monday, Wednesday, Saturday) on YouTube.
 
 > **Disclaimer:** I'm learning this too. If you spot a mistake, open an issue and I'll fix it and credit you.
 
@@ -21,8 +21,8 @@ A one-year public learning repository (January 2027 to December 2027) documentin
 1. **Follow the syllabus in order** — Start with [syllabus/README.md](syllabus/README.md) and work through the four parallel tracks (DSA, Core CS, Open Source, Projects).
 2. **Read the topic README first** — Each topic folder under `dsa/` has a `README.md` covering the pattern, when to use it, a Java template, common mistakes, and interview tips.
 3. **Attempt before looking at solutions** — Pick problems from `assignments.md` (grouped into **Learn**, **Practice**, and **Challenge**), solve them on your own, and only then compare approaches.
-4. **Spaced repetition** — Wait one week and re-solve a problem from scratch without notes before checking its box in `assignments.md`.
-5. **Track progress** — Run `python scripts/update_progress.py` after adding new solutions to regenerate [PROGRESS.md](PROGRESS.md) and update the solved badge above.
+4. **Spaced repetition & honest status tracking** — Every `.java` file records one of four statuses (`Attempted`, `Solved independently`, `Re-solved after one week`, `Interview-ready`). Only independently solved problems count toward the progress badge above; wait one week and re-solve without help before ticking `assignments.md`.
+5. **Track progress** — Run `python scripts/update_progress.py` after adding or updating solutions to regenerate [PROGRESS.md](PROGRESS.md) and update the badge above.
 
 ---
 
@@ -44,10 +44,10 @@ A one-year public learning repository (January 2027 to December 2027) documentin
 | 05 | Strings | P1 | [dsa/05-strings](dsa/05-strings/) |
 | 06 | Linked Lists | P1 | [dsa/06-linked-lists](dsa/06-linked-lists/) |
 | 07 | Stacks and Queues | P1 | [dsa/07-stacks-and-queues](dsa/07-stacks-and-queues/) |
-| 08 | Trees | P1 | [dsa/08-trees](dsa/08-trees/) |
-| 09 | Heaps | P1 | [dsa/09-heaps](dsa/09-heaps/) |
-| 10 | Tries | P2 | [dsa/10-tries](dsa/10-tries/) |
-| 11 | Recursion and Backtracking | P1 | [dsa/11-recursion-and-backtracking](dsa/11-recursion-and-backtracking/) |
+| 08 | Recursion and Backtracking | P1 | [dsa/08-recursion-and-backtracking](dsa/08-recursion-and-backtracking/) |
+| 09 | Trees | P1 | [dsa/09-trees](dsa/09-trees/) |
+| 10 | Heaps | P1 | [dsa/10-heaps](dsa/10-heaps/) |
+| 11 | Tries | P2 | [dsa/11-tries](dsa/11-tries/) |
 | 12 | Graphs | P1 | [dsa/12-graphs](dsa/12-graphs/) |
 | 13 | Dynamic Programming | P1 | [dsa/13-dynamic-programming](dsa/13-dynamic-programming/) |
 | 14 | Greedy | P2 | [dsa/14-greedy](dsa/14-greedy/) |
@@ -74,8 +74,12 @@ A one-year public learning repository (January 2027 to December 2027) documentin
 
 ---
 
-## Links
+## Links & Public Profile
 
 - **YouTube Channel (Tharu Codes):** TODO
 - **LinkedIn:** TODO
 - **Study Group:** TODO
+
+### GitHub Repository Metadata (About Section)
+- **Description:** One-year public journey learning DSA in Java, Core CS, open source (GSoC/MLH), and backend projects — Tharu Codes (Zero to Offer).
+- **Suggested Topics:** `java`, `dsa`, `data-structures-and-algorithms`, `leetcode`, `computer-science`, `spring-boot`, `system-design`, `zero-to-offer`

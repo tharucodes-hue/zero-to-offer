@@ -17,18 +17,19 @@ Four tracks run in parallel, not one after another.
 - Track C: Open source, GSoC and MLH (public proof of work)
 - Track D: Projects and engineering tools (Git, Linux, SQL, Docker, a big project)
 
-Weekly rhythm (adjust to available hours):
+Weekly rhythm (adjust to available hours; 3 scheduled video uploads on Mon, Wed, Sat):
 
 | Day | Focus |
 |---|---|
-| Mon, Tue | DSA topic study and problems |
-| Wed | Core CS subject (lecture and notes) |
-| Thu | DSA problems plus open source work |
-| Fri | Core CS practice (questions, small labs) |
-| Sat | Project or open source contribution, revision |
-| Sun | Record the weekly video, push solutions to GitHub, post a LinkedIn summary |
+| Mon | DSA topic study + **Upload Video 1** (Pattern / Concept + 1–2 walkthroughs; ~30 min record, ~30–45 min edit) |
+| Tue | DSA problems + re-solve 1-week-old problems |
+| Wed | Core CS subject (lecture and notes) + **Upload Video 2** (Core CS concept or lab demo; ~30 min record, ~30–45 min edit) |
+| Thu | DSA problems plus open-source issue reading / small PR work |
+| Fri | Core CS practice (questions, small labs) + quarterly project work |
+| Sat | Revision + project/open-source progress + **Upload Video 3** (Problem breakdown / mistakes & OS corner; ~30 min record, ~30–45 min edit) |
+| Sun | Rest, plan next week, run `python scripts/update_progress.py`, push weekly updates, post LinkedIn summary |
 
-Rule for every topic: learn it, solve problems on it, write short notes, then teach it on Sunday. If you cannot explain it on camera, you have not learned it yet.
+Rule for every topic: learn it, solve problems on it, write short notes, then teach it in your Mon/Wed/Sat uploads. If you cannot explain it on camera, you have not learned it yet.
 
 ## Quarter overview
 
@@ -65,6 +66,10 @@ Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are 
     * Shadowing
     * Variable length arguments
     * Overloading
+* `[+]` Java Collections Basics (P1 prerequisite, before HashMap-heavy problems)
+    * `List` (`ArrayList`), `Map` (`HashMap`, `LinkedHashMap`, `TreeMap`), `Set` (`HashSet`)
+    * `Deque` (`ArrayDeque`), `PriorityQueue`
+    * Common idioms: `getOrDefault`, `computeIfAbsent`, custom `Comparator`
 * Arrays (P1)
     * Introduction
     * Memory management
@@ -454,7 +459,7 @@ Cloud, Terraform, CI/CD at depth, and AI and LLM work come after this year.
 
 | Month | DSA | Core CS | Open source / career |
 |---|---|---|---|
-| Jan | Java for DSA, arrays, hashing, two pointers, sliding window | Discrete math begins | Git, GitHub, first small contributions, set up channel |
+| Jan | Java & Collections for DSA, arrays, hashing, two pointers, sliding window | Discrete math begins | Git, GitHub, first small contributions, set up channel |
 | Feb | Prefix sums, binary search, linked lists, stacks | Computer architecture begins | Choose GSoC organizations, join their communities |
 | Mar | Recursion, sorting, bit manipulation, math | Architecture continues, intro to OS | Real issue fixes, start proposal draft |
 | Apr | Trees, heaps | OS: processes, scheduling | Submit GSoC proposal, MLH hackathon |
@@ -467,15 +472,13 @@ Cloud, Terraform, CI/CD at depth, and AI and LLM work come after this year.
 | Nov | Company-style sets, mocks | System design foundations, revision | Capstone project, resume |
 | Dec | Mocks, revision | Revision of all subjects, TOC and compilers light | Year-end review, plan year 2, start applying |
 
-## Weekly Sunday video structure
+## Weekly 3-Video Schedule (Mon / Wed / Sat)
 
-1. Concept (10 min): the week's DSA pattern or core CS topic
-2. Walkthrough (30 min): three problems or one core CS demo, brute force then optimal, code in Java
-3. Recap (10 min): cheat sheet and how to spot the pattern
-4. Honest section (5 min): what confused me, what I got wrong
-5. Open source corner (5 min): what I contributed this week
+Keep recording and editing focused so 3 uploads per week remain sustainable alongside study and projects (aim for ~60–75 minutes total per video: ~25–30 min recording + ~30–45 min editing/uploading):
 
-Cut the recording into 4 to 6 videos, and publish across the week.
+1. **Monday (DSA Pattern & Walkthrough):** Introduce the week's DSA pattern (5–8 min) + walk through 1–2 problems from brute force to optimal in Java (15–20 min).
+2. **Wednesday (Core CS / Engineering):** Teach one Core CS concept, run a quick lab/demo, or share a quarterly project milestone (15–25 min).
+3. **Saturday (Deep Dive, Mistakes & Open Source):** Break down a harder problem, cover "what confused me / mistakes made this week" (5 min), and share an open-source progress update (5 min).
 
 ## What each target company tends to test
 

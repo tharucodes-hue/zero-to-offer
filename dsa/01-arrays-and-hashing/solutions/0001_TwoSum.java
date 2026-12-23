@@ -2,6 +2,7 @@
  * Title: Two Sum
  * Platform: LeetCode #1
  * Difficulty: Easy
+ * Status: Solved independently
  * Pattern: Arrays and Hashing
  * Approach:
  *   Scan the array once while storing each seen value and its index in a HashMap.

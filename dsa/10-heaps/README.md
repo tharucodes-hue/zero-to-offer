@@ -1,4 +1,4 @@
-# 09. Heaps
+# 10. Heaps
 
 **Priority:** P1
 

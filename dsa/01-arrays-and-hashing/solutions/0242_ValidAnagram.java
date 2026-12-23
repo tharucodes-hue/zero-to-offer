@@ -2,6 +2,7 @@
  * Title: Valid Anagram
  * Platform: LeetCode #242
  * Difficulty: Easy
+ * Status: Solved independently
  * Pattern: Arrays and Hashing
  * Approach:
  *   Check that both strings have equal length, then count character frequencies in an int[26] array.

@@ -6,6 +6,19 @@
 
 Arrays store elements contiguously in memory for O(1) index access, while hash tables (`HashMap`, `HashSet`) trade O(n) extra space for O(1) average lookup, insertion, and frequency counting. Combining array scans with hashing eliminates nested loops and turns many O(n^2) brute-force checks into single-pass O(n) solutions.
 
+## Java Collections Primer (Read Before HashMap Problems)
+
+Before jumping into HashMap-heavy problems, make sure you are comfortable with these standard `java.util` interfaces and implementations:
+
+| Structure | Java Class | Average Ops | When to Use |
+|---|---|---|---|
+| Dynamic array | `ArrayList<T>` | O(1) get/append | Resizable lists, returning variable-size results |
+| Hash table | `HashMap<K, V>` | O(1) get/put | Frequency maps, index lookup (`map.getOrDefault`, `computeIfAbsent`) |
+| Hash set | `HashSet<T>` | O(1) add/contains | Deduplication, O(1) membership checks |
+| Ordered map | `LinkedHashMap<K, V>` | O(1) get/put | Preserving insertion or access order (LRU Cache) |
+| Sorted map | `TreeMap<K, V>` | O(log n) | Range queries, `floorKey` / `ceilingKey` |
+| Stack / Queue | `ArrayDeque<T>` | O(1) push/pop/poll | Prefer over legacy `Stack` and `LinkedList` |
+
 ## When to Use It
 
 - You need to check membership, duplicates, or complements quickly (e.g., `target - x`).

@@ -1,11 +1,12 @@
-name: Java Compile Check
+name: Java Compile & JUnit CI
 
 on:
   push:
   pull_request:
 
 jobs:
-  compile-java:
+  compile-and-verify-dsa:
+    name: Compile & Run DSA / Core CS Java Files
     runs-on: ubuntu-latest
 
     steps:
@@ -18,7 +19,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Compile every Java file individually
+      - name: Compile and run every Java solution file individually
         shell: bash
         run: |
           set -euo pipefail
@@ -34,11 +35,19 @@ jobs:
 
           failed=0
           for file in "${java_files[@]}"; do
-            echo "Compiling $file..."
+            echo "Checking $file..."
             rm -rf "$out_dir"/*
             if ! javac -d "$out_dir" "$file"; then
               echo "::error file=$file::Failed to compile $file"
               failed=1
+              continue
+            fi
+
+            if grep -q "public static void main" "$file"; then
+              if ! java -ea -cp "$out_dir" Solution; then
+                echo "::error file=$file::Test assertions failed in $file"
+                failed=1
+              fi
             fi
           done
 
@@ -46,4 +55,35 @@ jobs:
             exit 1
           fi
 
-          echo "All ${#java_files[@]} Java file(s) compiled successfully."
+          echo "All ${#java_files[@]} Java file(s) compiled and passed assertions."
+
+  project-junit-tests:
+    name: Run Project JUnit 5 Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17 with Maven cache
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'maven'
+
+      - name: Run Maven JUnit tests for all projects
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t poms < <(find projects -name "pom.xml" | sort)
+
+          if [ ${#poms[@]} -eq 0 ]; then
+            echo "No Maven projects found under projects/."
+            exit 0
+          fi
+
+          for pom in "${poms[@]}"; do
+            echo "Running JUnit suite for $pom..."
+            mvn -B -f "$pom" test
+          done

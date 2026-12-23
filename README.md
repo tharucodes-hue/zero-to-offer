@@ -81,5 +81,5 @@ A one-year public learning repository (January 2027 to December 2027) documentin
 - **Study Group:** TODO
 
 ### GitHub Repository Metadata (About Section)
-- **Description:** One-year public journey learning DSA in Java, Core CS, open source (GSoC/MLH), and backend projects — Tharu Codes (Zero to Offer).
-- **Suggested Topics:** `java`, `dsa`, `data-structures-and-algorithms`, `leetcode`, `computer-science`, `spring-boot`, `system-design`, `zero-to-offer`
+- **Description:** One-year public journey learning Java, DSA, Core CS, backend engineering and open source | Tharu Codes
+- **Topics:** `java`, `dsa`, `leetcode`, `backend-development`, `computer-science`, `spring-boot`, `learning-in-public`

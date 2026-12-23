@@ -1,6 +1,6 @@
 # Track A: DSA Syllabus (Java)
 
-Follows the topic order of the Kunal Kushwaha bootcamp. Topics marked `[+]` are additions for the target companies. The tag after each main topic is its interview priority: **P1** is asked constantly, **P2** often, **P3** occasionally.
+ Topics marked `[+]` are additions for the target companies. The tag after each main topic is its interview priority: **P1** is asked constantly, **P2** often, **P3** occasionally.
 
 ## Topic Order
 

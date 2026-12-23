@@ -76,8 +76,8 @@ A one-year public learning repository (January 2027 to December 2027) documentin
 
 ## Links & Public Profile
 
-- **YouTube Channel (Tharu Codes):** TODO
-- **LinkedIn:** TODO
+- **YouTube Channel (Tharu Codes):** https://www.youtube.com/channel/UCw48UnZdunIk0fnn8SwqbtA
+- **LinkedIn:** https://www.linkedin.com/in/tharunya-swaminathan-16b007412
 - **Study Group:** TODO
 
 ### GitHub Repository Metadata (About Section)
